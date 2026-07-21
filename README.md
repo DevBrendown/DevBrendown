@@ -1,32 +1,31 @@
-## 👋 Brendow Rodrigues (DevBrendown)
-
-<div>
-  <img src="https://img.shields.io/badge/Principal_Função-Analista_de_Dados-1565C0?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Especialidade-Automação_Corporativa-2E7D32?style=for-the-badge">
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=0:1565C0,50:2E7D32,100:0A7BCC&text=Brendow%20Rodrigues&reversal=false&fontColor=F5F5E6&textBg=false&animation=fadeIn&fontSize=65&desc=DevBrendown&descAlignY=70&descSize=22">
 </div>
 
-Olá! Meu nome é **Brendow Rodrigues**, também conhecido como **DevBrendown**.  
-Sou desenvolvedor focado em **soluções corporativas**, **automação de processos** e **análise de dados**, utilizando principalmente o ecossistema Google e tecnologias web.
+<h1 align="center">🧉 Olá, e seja bem-vindo(a)! 👋</h1>
 
-Neste perfil, compartilho projetos, estudos e experimentos voltados para **Apps Script, Google Sheets, dashboards, KPIs e visualização de dados com Python**.
+<h2 align="center">Quem sou eu?</h2>
+<p align="center">Me chamo <b>Brendow Rodrigues</b> e sou:</p>
+<ul>
+  <li>Analista de Dados & desenvolvedor de automações corporativas 📊</li>
+  <li>Direto do Paraná, Brasil 🧉</li>
+  <li>Apaixonado por transformar processos manuais em soluções automatizadas com o ecossistema Google 💻</li>
+  <li>Explorador de projetos criativos nas horas vagas 🚀</li>
+</ul>
 
+<h2 align="center">E no momento estou:</h2>
+<ul>
+  <li>Aprofundando conhecimentos em Python aplicado a dados e storytelling com gráficos 📈</li>
+  <li>Estruturando soluções corporativas escaláveis com Apps Script e FastAPI ⚙️</li>
+  <li>Ampliando meus conhecimentos em:</li>
+  <br>
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=js,html,css,py,git,github,vscode">
+  </p>
+</ul>
 
-## 🧩 Tecnologias que utilizo
-
-<div>
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-</div>
-
-
-## 📊 Ferramentas & Plataformas
-
-<div>
+<h2 align="center">Ferramentas & Plataformas do dia a dia</h2>
+<div align="center">
   <img src="https://img.shields.io/badge/Google_Sheets-34A853?logo=google-sheets&logoColor=white&style=for-the-badge">
   <img src="https://img.shields.io/badge/Apps_Script-4285F4?logo=google&logoColor=white&style=for-the-badge">
   <img src="https://img.shields.io/badge/Looker_Studio-1A73E8?logo=google-analytics&logoColor=white&style=for-the-badge">
@@ -36,43 +35,27 @@ Neste perfil, compartilho projetos, estudos e experimentos voltados para **Apps 
   <img src="https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white&style=for-the-badge">
 </div>
 
+<h2 align="center">Quer trocar uma ideia ou conhecer meus projetos?</h2>
+<p align="center">Não hesite em me dar um toque!</p>
+<p align="center">
+  <a href="https://www.instagram.com/brendown.png/" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=instagram">
+  </a>
+  <a href="mailto:brendowrodrigues7@gmail.com" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=gmail">
+  </a>
+  <a href="https://www.linkedin.com/in/brendow-rodrigues-360b172a6" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=linkedin">
+  </a>
+  <a href="https://github.com/DevBrendown" target="_blank" rel="noopener noreferrer">
+    <img src="https://skillicons.dev/icons?i=github">
+  </a>
+</p>
 
-## 📈 Bibliotecas de Dados
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=DevBrendown&theme=vitesse&border_radius=25&date_format=j%20M%5B%20Y%5D&background=45%2C0A7BCC%2C000106&border=1565C0" alt="GitHub Streak" />
+  </a>
+</p>
 
-<div>
-  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Seaborn-Data_Visualization-4C72B0?style=for-the-badge">
-</div>
-
-## 💻 Demais Serviços
-
-<div>
-  <img src="https://img.shields.io/badge/Integração_de_Sistemas-3949AB?logo=icloud&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Automação_Web-00ACC1?logo=selenium&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Automação_Corporativa-1E88E5?logo=robotframework&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Dashboards_de_Dados-FF9800?logo=googleanalytics&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Integração_de_APIs-009688?logo=fastapi&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Automatização_Google_Drive-0F9D58?logo=google-drive&logoColor=white&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Automatização_Google_Forms-7248B9?logo=googleforms&logoColor=white&style=for-the-badge">
-</div>
-
-
-## ⚙️ O que eu faço
-
-- Automação de processos com Google Sheets e Apps Script  
-- Criação de KPIs, relatórios e dashboards  
-- Integração entre sistemas e planilhas  
-- Análise e visualização de dados com Python  
-- Desenvolvimento web para sistemas internos  
-
-
-## 📚 Atualmente aprendendo
-
-- Python aplicado a dados  
-- Visualização e storytelling com gráficos  
-- Estruturação de soluções corporativas escaláveis  
-
----
-☕💻
+<p align="center">☕💻🧉</p>
